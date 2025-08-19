@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercearia Tudo Um Pouco</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Cabeçalho fixo */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    /* Banner responsivo */
+    .banner {
+      width: 100%;
+      height: 120px;
+      background: url("imagens/banner.png") no-repeat center;
+      background-size: contain;
+      background-color: #b22222;
+    }
+
+    nav {
+      background: #246624;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap; /* quebra em 2 linhas no celular */
+      gap: 10px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Espaço para o conteúdo não ficar atrás do header */
+    .conteudo {
+      padding-top: 190px; /* altura do banner + menu */
+    }
+
+    /* Produtos em grid responsivo */
+    .produtos {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+      padding: 15px;
+    }
+
+    .produto {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .produto img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    .produto h3 {
+      margin: 8px 0 5px;
+      font-size: 16px;
+    }
+
+    .produto p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .preco {
+      color: #2c7a2c;
+      font-weight: bold;
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    footer {
+      background: #2c7a2c;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    /* 📱 Ajustes para telas maiores (PC / tablet) */
+    @media (min-width: 768px) {
+      .banner {
+        height: 180px;
+        background-size: cover; /* no PC pode cobrir toda a faixa */
+      }
+
+      nav a {
+        font-size: 16px;
+      }
+
+      .conteudo {
+        padding-top: 260px;
+      }
+
+      .produtos {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .produto h3 {
+        font-size: 18px;
+      }
+
+      .preco {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Banner fixo -->
+    <div class="banner"></div>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Produtos</a>
+      <a href="#">Promoções</a>
+      <a href="https://wa.me/556191875069" target="_blank">WhatsApp</a>
+    </nav>
+  </header>
+
+  <div class="conteudo">
+    <section class="produtos">
+      <div class="produto">
+        <img src="https://via.placeholder.com/200" alt="Arroz">
+        <h3>Arroz Branco</h3>
+        <p>Pacote de 5kg</p>
+        <div class="preco">R$ 25,00</div>
+      </div>
+
+      <div class="produto">
+        <img src="https://via.placeholder.com/200" alt="Feijão">
+        <h3>Feijão Carioca</h3>
+        <p>Pacote de 1kg</p>
+        <div class="preco">R$ 7,50</div>
+      </div>
+
+      <div class="produto">
+        <img src="https://via.placeholder.com/200" alt="Óleo de soja">
+        <h3>Óleo de Soja</h3>
+        <p>Garrafa de 900ml</p>
+        <div class="preco">R$ 6,20</div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Mercearia Tudo Um Pouco - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
